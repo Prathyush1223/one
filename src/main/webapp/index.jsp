@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b14">
 <title>NexusShop — Discover your next favourite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -62,6 +62,7 @@ html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
 </style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker">A LITTLE SOMETHING EXTRA FOR YOUR FIRST ORDER</span><strong class="offer-headline">GET <span>70% OFF</span></strong><a class="offer-cta" href="#products">SHOP THE OFFER <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time welcome offer</span></div>
@@ -116,7 +117,7 @@ let seconds=24*60*60;function tick(){document.getElementById("hours").textConten
 // Theme switcher: remember the visitor's choice and fall back to system preference.
 const themeToggle=document.getElementById("themeToggle");
 const savedTheme=localStorage.getItem("nexusshop-theme");
-const initialTheme=savedTheme||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+const initialTheme=savedTheme||"dark";
 function applyTheme(theme){document.documentElement.dataset.theme=theme;const dark=theme==="dark";themeToggle.innerHTML='<i class="fa-solid '+(dark?"fa-sun":"fa-moon")+'"></i>';themeToggle.setAttribute("aria-label",dark?"Switch to light theme":"Switch to dark theme");themeToggle.title=dark?"Switch to light theme":"Switch to dark theme";document.querySelector('meta[name="theme-color"]').content=dark?"#11151b":"#f7f6f2";}
 applyTheme(initialTheme);
 themeToggle.addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";applyTheme(next);localStorage.setItem("nexusshop-theme",next);});
