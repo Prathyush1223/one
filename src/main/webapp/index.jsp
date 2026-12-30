@@ -3,97 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f0e8">
-  <meta name="description" content="Prathyush — developer building thoughtful web experiences and exploring cloud engineering.">
-  <title>Prathyush — Developer & Cloud Engineer in Progress</title>
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Prathyush — developer portfolio and cloud engineering learning dashboard.">
+  <title>Prathyush — Workspace</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="wordmark" href="#home" aria-label="Prathyush home">P<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
-    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-      <a href="#work">Work <span>01</span></a>
-      <a href="#about">About <span>02</span></a>
-      <a href="#toolkit">Toolkit <span>03</span></a>
-      <a class="nav-contact" href="#contact">Let's talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-    </nav>
-  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Prathyush workspace home"><span class="brand-mark">P</span><span>prathyush<span class="brand-period">.</span></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Dashboard navigation">
+        <a class="active" href="#overview"><i class="fa-solid fa-grid-2"></i><span>Overview</span></a>
+        <a href="#projects"><i class="fa-regular fa-folder-open"></i><span>Projects</span><span class="nav-count">02</span></a>
+        <a href="#journey"><i class="fa-solid fa-route"></i><span>Learning path</span></a>
+        <a href="#toolkit"><i class="fa-solid fa-layer-group"></i><span>Tech stack</span></a>
+        <a href="#contact"><i class="fa-regular fa-paper-plane"></i><span>Contact</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-card"><div class="sidebar-card-icon"><i class="fa-solid fa-cloud"></i></div><p>Building toward the cloud.</p><span>One project at a time.</span><a href="#journey">View learning path <i class="fa-solid fa-arrow-right"></i></a></div>
+        <a class="github-link" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i><span>GitHub profile</span><i class="fa-solid fa-arrow-up-right-from-square external"></i></a>
+        <div class="profile-mini"><div class="avatar">P</div><div><strong>Prathyush</strong><small>Developer · Cloud learner</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
 
-  <main id="home">
-    <section class="hero section-wrap">
-      <div class="hero-topline"><span class="eyebrow"><i class="status-dot"></i> AVAILABLE FOR OPPORTUNITIES</span><span class="mono hero-index">PORTFOLIO / 2026</span></div>
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="hello reveal">Hey, I'm Prathyush <span class="wave">✳</span></p>
-          <h1 class="reveal">I build for<br><span class="outlined">the</span> <span class="accent-word">curious.</span></h1>
-          <p class="hero-description reveal">Developer with a growing focus on cloud engineering. I like turning ideas into useful digital experiences—and learning how to make them work reliably at scale.</p>
-          <div class="hero-actions reveal">
-            <a class="button button-dark" href="#work">Explore my work <i class="fa-solid fa-arrow-down"></i></a>
-            <a class="text-link" href="#contact">Get in touch <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    <main class="main-area" id="overview">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+        <div class="breadcrumbs"><span>Workspace</span><i class="fa-solid fa-chevron-right"></i><strong>Overview</strong></div>
+        <div class="topbar-right"><span class="topbar-date"><i class="fa-regular fa-calendar"></i> Personal dashboard</span><a class="topbar-github" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square external"></i></a></div>
+      </header>
+
+      <div class="dashboard-content">
+        <section class="welcome-row">
+          <div><div class="welcome-kicker"><span class="pulse-dot"></span> YOUR CREATIVE WORKSPACE</div><h1>Good to see you, Prathyush <span>✦</span></h1><p>A snapshot of what I'm building, learning and exploring.</p></div>
+          <a class="primary-button" href="#projects"><i class="fa-solid fa-arrow-up-right-from-square"></i> Explore projects</a>
+        </section>
+
+        <section class="hero-banner">
+          <div class="banner-copy"><span class="banner-label">CURRENT DIRECTION</span><h2>Curious by nature.<br><em>Cloud-focused</em> by design.</h2><p>Growing from software development into cloud engineering—learning the systems behind reliable applications.</p><a href="#journey" class="banner-link">Explore my learning path <i class="fa-solid fa-arrow-right"></i></a></div>
+          <div class="banner-art" aria-hidden="true"><div class="banner-orbit orbit-a"></div><div class="banner-orbit orbit-b"></div><div class="banner-cloud"><i class="fa-solid fa-cloud"></i><span>BUILD</span><b>∞</b></div><span class="art-node node-one"><i class="fa-brands fa-aws"></i></span><span class="art-node node-two"><i class="fa-brands fa-linux"></i></span><span class="art-node node-three"><i class="fa-brands fa-docker"></i></span></div>
+        </section>
+
+        <section class="stat-grid" aria-label="Workspace highlights">
+          <article class="stat-card"><div class="stat-top"><span>FEATURED PROJECTS</span><span class="stat-icon violet"><i class="fa-regular fa-folder-open"></i></span></div><div class="stat-value">02</div><p>Portfolio & cloud learning lab</p><div class="stat-foot"><span class="tiny-dot violet-dot"></span> Building and documenting</div></article>
+          <article class="stat-card"><div class="stat-top"><span>CORE FOCUS</span><span class="stat-icon cyan"><i class="fa-solid fa-cloud"></i></span></div><div class="stat-value text-value">Cloud engineering</div><p>Infrastructure, systems and delivery</p><div class="stat-foot"><span class="tiny-dot cyan-dot"></span> Career direction</div></article>
+          <article class="stat-card"><div class="stat-top"><span>WORK STYLE</span><span class="stat-icon amber"><i class="fa-solid fa-code"></i></span></div><div class="stat-value text-value">Learn by doing</div><p>Small steps. Real-world practice.</p><div class="stat-foot"><span class="tiny-dot amber-dot"></span> Hands-on mindset</div></article>
+        </section>
+
+        <section class="content-grid" id="projects">
+          <div class="panel projects-panel"><div class="panel-heading"><div><span class="panel-kicker">THE WORKBENCH</span><h2>Featured projects</h2></div><span class="panel-counter">02 PROJECTS</span></div>
+            <article class="project-row"><div class="project-thumb shop-thumb"><div class="thumb-window"><div class="thumb-dots"><i></i><i></i><i></i></div><div class="thumb-shop">N<span>EXUS</span></div><div class="thumb-line"></div><div class="thumb-blocks"><i></i><i></i><i></i></div></div><span class="thumb-symbol"><i class="fa-solid fa-bag-shopping"></i></span></div><div class="project-info"><div class="project-title-line"><h3>NexusShop</h3><span class="status-pill status-design">Web experience</span></div><p>A responsive storefront concept built with Java, JSP and front-end technologies.</p><div class="tag-list"><span>Java / JSP</span><span>CSS</span><span>Maven</span></div><a href="https://github.com/Prathyush1223/one" target="_blank" rel="noreferrer" class="project-open">View repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+            <article class="project-row"><div class="project-thumb cloud-thumb"><div class="terminal-mini"><div class="terminal-mini-top"><i></i><i></i><i></i><span>cloud-lab</span></div><p><b>$</b> ls data/</p><p class="term-muted">raw · processed · backup</p><p><b>$</b> aws s3 sync ...</p><p class="term-green">↳ learning in progress</p></div><span class="thumb-symbol"><i class="fa-solid fa-server"></i></span></div><div class="project-info"><div class="project-title-line"><h3>Linux → AWS Lab</h3><span class="status-pill status-progress">In progress</span></div><p>A practical journey through Linux, data workflows, Amazon S3 and AWS DataSync.</p><div class="tag-list"><span>Linux</span><span>AWS</span><span>DataSync</span></div><a href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer" class="project-open">Explore GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article>
+            <div class="panel-footer"><span>More experiments are on the way.</span><a href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer">All repositories <i class="fa-solid fa-arrow-right"></i></a></div>
           </div>
-        </div>
-        <div class="hero-art reveal" aria-label="Abstract creative illustration">
-          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-          <div class="art-sticker sticker-top">MAKE<br>IT MATTER <i class="fa-solid fa-star"></i></div>
-          <div class="art-core"><span>P</span><small>BUILD / LEARN / REPEAT</small></div>
-          <div class="art-sticker sticker-bottom"><i class="fa-solid fa-code"></i> ALWAYS<br>IN PROGRESS</div>
-          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✳</span>
-        </div>
+
+          <div class="panel journey-panel" id="journey"><div class="panel-heading"><div><span class="panel-kicker">KEEP MOVING FORWARD</span><h2>Learning path</h2></div><span class="journey-icon"><i class="fa-solid fa-route"></i></span></div><p class="journey-intro">The roadmap I'm following toward becoming a Cloud Engineer.</p><div class="journey-list"><div class="journey-item done"><span class="journey-marker"><i class="fa-solid fa-check"></i></span><div><strong>Linux & terminal foundations</strong><small>Commands, files and project structure</small></div><span class="journey-state">FOUNDATIONS</span></div><div class="journey-item current"><span class="journey-marker"><i class="fa-solid fa-play"></i></span><div><strong>AWS core services</strong><small>IAM, S3, EC2 and networking</small></div><span class="journey-state">FOCUS</span></div><div class="journey-item"><span class="journey-marker"></span><div><strong>Containers & automation</strong><small>Docker, CI/CD and Terraform</small></div><span class="journey-state">UP NEXT</span></div><div class="journey-item"><span class="journey-marker"></span><div><strong>Orchestration & delivery</strong><small>Kubernetes and deployment projects</small></div><span class="journey-state">LATER</span></div></div><a class="journey-link" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer">Follow the journey <i class="fa-solid fa-arrow-right"></i></a></div>
+        </section>
+
+        <section class="panel stack-panel" id="toolkit"><div class="panel-heading"><div><span class="panel-kicker">TOOLS I USE & EXPLORE</span><h2>My tech stack</h2></div><span class="panel-counter">ALWAYS EVOLVING</span></div><div class="stack-grid"><div class="stack-item"><span class="stack-icon java"><i class="fa-brands fa-java"></i></span><div><strong>Java & JSP</strong><small>Application development</small></div></div><div class="stack-item"><span class="stack-icon linux"><i class="fa-brands fa-linux"></i></span><div><strong>Linux</strong><small>Command line & systems</small></div></div><div class="stack-item"><span class="stack-icon aws"><i class="fa-brands fa-aws"></i></span><div><strong>AWS</strong><small>Cloud fundamentals</small></div></div><div class="stack-item"><span class="stack-icon docker"><i class="fa-brands fa-docker"></i></span><div><strong>Docker</strong><small>Containerization · learning</small></div></div><div class="stack-item"><span class="stack-icon git"><i class="fa-brands fa-git-alt"></i></span><div><strong>Git & GitHub</strong><small>Version control</small></div></div><div class="stack-item"><span class="stack-icon terminal"><i class="fa-solid fa-terminal"></i></span><div><strong>Terminal & Maven</strong><small>Developer workflow</small></div></div></div></section>
+
+        <section class="contact-panel" id="contact"><div class="contact-copy"><span class="panel-kicker">HAVE A PROJECT OR OPPORTUNITY?</span><h2>Let's build<br><em>something useful.</em></h2><p>I'm always open to connecting, learning from others and exploring new opportunities.</p><a href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer" class="primary-button light-button"><i class="fa-brands fa-github"></i> Connect on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="contact-decoration" aria-hidden="true"><i class="fa-solid fa-paper-plane"></i><span></span></div></section>
+        <footer class="footer"><span>© <span id="year"></span> Prathyush</span><span>Designed with curiosity <b>✦</b></span><a href="#overview">Back to top ↑</a></footer>
       </div>
-      <div class="hero-foot"><span class="mono">BASED IN INDIA · WORKING EVERYWHERE</span><a href="#work" class="scroll-cue">SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down"></i></a></div>
-    </section>
-
-    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track"><span>DEVELOPMENT <b>✳</b> CLOUD ENGINEERING <b>✳</b> CREATIVE PROBLEM SOLVING <b>✳</b> CONTINUOUS LEARNING <b>✳</b> DEVELOPMENT <b>✳</b> CLOUD ENGINEERING <b>✳</b> CREATIVE PROBLEM SOLVING <b>✳</b> CONTINUOUS LEARNING <b>✳</b></span></div></section>
-
-    <section class="work section-wrap" id="work">
-      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I've<br><em>been building.</em></h2></div><p class="section-note">A few projects, experiments and learning journeys. The best work is always a work in progress.</p></div>
-      <div class="project-grid">
-        <article class="project-card project-feature reveal">
-          <a class="project-visual shop-visual" href="https://github.com/Prathyush1223/one" target="_blank" rel="noreferrer" aria-label="View NexusShop repository">
-            <div class="browser-bar"><span></span><span></span><span></span><small>nexus.shop / storefront</small></div>
-            <div class="shop-mock"><div class="mock-nav">NEXUS<span>SHOP.</span><i>☰</i></div><div class="mock-hero"><small>THE GOOD THINGS EDIT</small><strong>Find your<br><i>next favourite.</i></strong><b>EXPLORE COLLECTION ↗</b></div><div class="mock-products"><span></span><span></span><span></span></div></div>
-            <span class="visual-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-          <div class="project-meta"><div><span class="project-type">01 — WEB EXPERIENCE</span><h3>NexusShop</h3><p>A responsive storefront concept focused on product discovery, clear hierarchy and a polished shopping experience.</p></div><a class="project-link" href="https://github.com/Prathyush1223/one" target="_blank" rel="noreferrer" aria-label="Open NexusShop on GitHub"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-          <div class="tags"><span>Java / JSP</span><span>HTML & CSS</span><span>JavaScript</span><span>Maven</span></div>
-        </article>
-        <article class="project-card reveal">
-          <a class="project-visual cloud-visual" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer" aria-label="View cloud learning work on GitHub">
-            <div class="cloud-grid"></div><div class="cloud-window"><div class="terminal-head"><i></i><i></i><i></i><span>cloud-lab.sh</span></div><div class="terminal-body"><p><b>$</b> ls -la</p><p class="terminal-muted">linux/ &nbsp; data/ &nbsp; scripts/</p><p><b>$</b> aws s3 sync ./data s3://...</p><p class="terminal-green">✓ learning in progress</p><p><b>$</b> <span class="cursor"></span></p></div></div>
-            <span class="visual-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-          <div class="project-meta"><div><span class="project-type">02 — CLOUD LEARNING LAB</span><h3>Linux → AWS</h3><p>A hands-on learning journey exploring Linux, data workflows, S3 and AWS DataSync fundamentals.</p></div><a class="project-link" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer" aria-label="Open GitHub profile"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
-          <div class="tags"><span>Linux</span><span>AWS</span><span>Amazon S3</span><span>DataSync</span></div>
-        </article>
-      </div>
-      <p class="work-foot mono">MORE EXPERIMENTS COMING SOON <span>↗</span></p>
-    </section>
-
-    <section class="about section-wrap" id="about">
-      <div class="section-heading"><div><p class="eyebrow">02 / A LITTLE ABOUT ME</p><h2>Curiosity is my<br><em>favourite tool.</em></h2></div><div class="about-stamp"><span>STAY<br>CURIOUS</span><i class="fa-solid fa-asterisk"></i></div></div>
-      <div class="about-content"><p class="about-lead">I'm interested in the space where <span>software, systems and creativity</span> meet.</p><div class="about-detail"><p>I enjoy understanding how things work—from writing an interface to exploring the infrastructure behind an application. Right now, I'm strengthening my foundations in development, Linux and AWS while working toward a Cloud Engineer career.</p><p>I believe in learning by building, asking better questions and getting a little better with every iteration.</p><a class="text-link" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer">A peek at my GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></div>
-    </section>
-
-    <section class="toolkit section-wrap" id="toolkit">
-      <div class="section-heading"><div><p class="eyebrow">03 / MY TOOLKIT</p><h2>Tools of the<br><em>trade.</em></h2></div><p class="section-note">A growing toolkit. Some are daily drivers; others are skills I'm actively exploring.</p></div>
-      <div class="toolkit-grid">
-        <div class="toolkit-card"><span class="tool-number">01</span><i class="fa-solid fa-code"></i><h3>Development</h3><p>Java · HTML · CSS · JavaScript · JSP</p></div>
-        <div class="toolkit-card"><span class="tool-number">02</span><i class="fa-solid fa-cloud"></i><h3>Cloud & DevOps</h3><p>AWS · Linux · Docker · Jenkins · CI/CD</p><small>Actively learning</small></div>
-        <div class="toolkit-card"><span class="tool-number">03</span><i class="fa-solid fa-screwdriver-wrench"></i><h3>Workflow</h3><p>Git · GitHub · Maven · Terminal</p></div>
-      </div>
-    </section>
-
-    <section class="contact section-wrap" id="contact">
-      <div class="contact-panel"><div class="contact-top"><p class="eyebrow">04 / YOUR TURN</p><span class="mono">HAVE A GOOD ONE IN MIND?</span></div><h2>Let's make<br><em>something</em> happen.</h2><div class="contact-bottom"><p>Have an opportunity, an idea or just want to say hello? My GitHub is the best place to start.</p><a class="button button-light" href="https://github.com/Prathyush1223" target="_blank" rel="noreferrer">Find me on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><span class="contact-spark">✳</span></div>
-    </section>
-  </main>
-  <footer class="site-footer section-wrap"><a class="wordmark" href="#home">P<span>.</span></a><p>Designed with curiosity. Built one step at a time.</p><span class="mono">© <span id="year"></span> PRATHYUSH</span></footer>
+    </main>
+  </div>
   <script src="portfolio.js"></script>
 </body>
 </html>
